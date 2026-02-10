@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="dashboard">
+  <div class="container">
+    <nav class="nav">
+      <a class="logo" href="index.html">NSU Portal</a>
+      <div class="nav-links">
+        <a data-nav="primary" class="btn secondary" href="index.html">Home</a>
+        <a data-auth="logout" class="btn secondary" href="#">Logout</a>
+      </div>
+    </nav>
+
+    <div class="dashboard-wrap">
+      <div class="dashboard-inner">
+        <div class="card">
+          <h2>Your dashboard</h2>
+          <p class="helper">Authenticated profile info from the API.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="kv">
+            <div class="label">Name</div>
+            <div id="user-name">—</div>
+          </div>
+          <div class="kv">
+            <div class="label">Email</div>
+            <div id="user-email">—</div>
+          </div>
+        </div>
+
+        <div id="dashboard-error" class="error"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

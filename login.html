@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="login">
+  <div class="container">
+    <nav class="nav">
+      <a class="logo" href="index.html">NSU Portal</a>
+      <div class="nav-links">
+        <a data-nav="primary" class="btn secondary" href="index.html">Home</a>
+        <a data-auth="guest" class="btn secondary" href="signup.html">Sign up</a>
+        <a data-auth="logout" class="btn secondary" href="#">Logout</a>
+      </div>
+    </nav>
+
+    <div class="centered">
+      <div class="card">
+        <h2>Welcome back</h2>
+        <p class="helper">Login with your email and password.</p>
+
+        <form id="login-form" class="form">
+          <div>
+            <div class="label">Email</div>
+            <input id="email" class="input" type="email" required />
+          </div>
+          <div>
+            <div class="label">Password</div>
+            <input id="password" class="input" type="password" minlength="8" required />
+          </div>
+          <div id="form-error" class="error"></div>
+          <button class="btn" type="submit">Login</button>
+        </form>
+
+        <p class="helper">No account? <a href="signup.html">Create one</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
